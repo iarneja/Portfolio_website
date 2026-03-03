@@ -1,0 +1,393 @@
+<!-- =============================
+  FILE: index.html
+  Save this as index.html and place styles in styles.css (below)
+============================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ikjot Singh Arneja · Portfolio</title>
+  <meta name="description" content="Portfolio of Ikjot Singh Arneja – Frontend Developer & Cloud‑focused Engineer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">Ikjot Singh Arneja</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- HERO -->
+    <section class="hero container" id="home-hero" aria-label="Introduction">
+  <div class="hero-left">
+    <div class="avatar-wrap">
+<img src="main.jpg" class="avatar" style="object-position: 40% 100%;" alt="Portrait of Ikjot" />
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <p class="eyebrow">Hello, I'm</p>
+    <h1 class="title">Ikjot Singh Arneja</h1>
+    <p class="role">Frontend Developer</p>
+
+    <div class="cta-row">
+  <a class="btn" href="resume.pdf" download>View CV</a>
+  <a class="btn" href="#contact">Contact Info</a>
+</div>
+
+<div class="socials" aria-label="Social links">
+  <!-- LinkedIn -->
+  <a class="icon-btn" href="https://www.linkedin.com/in/ikjotsingh06" target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452H17.21v-5.569c0-1.329-.025-3.037-1.852-3.037-1.853 0-2.136 1.447-2.136 2.944v5.662H9.085V9h3.112v1.561h.044c.433-.82 1.492-1.686 3.068-1.686 3.282 0 3.886 2.159 3.886 4.969v6.608zM5.337 7.433a1.81 1.81 0 1 1 0-3.619 1.81 1.81 0 0 1 0 3.619zM6.993 20.452H3.679V9h3.314v11.452z"/></svg>
+  </a>
+
+  <!-- GitHub -->
+  <a class="icon-btn" href="https://github.com/iarneja" target="_blank" rel="noreferrer noopener" aria-label="GitHub">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.794 23.4c.6.112.82-.26.82-.58 0-.287-.01-1.047-.016-2.055-3.338.726-4.042-1.61-4.042-1.61-.546-1.388-1.333-1.758-1.333-1.758-1.09-.742.083-.727.083-.727 1.204.085 1.838 1.236 1.838 1.236 1.072 1.835 2.813 1.305 3.5.998.108-.79.42-1.305.764-1.606-2.665-.304-5.467-1.333-5.467-5.931 0-1.31.469-2.381 1.236-3.221-.124-.303-.536-1.525.117-3.178 0 0 1.008-.322 3.3 1.23a11.46 11.46 0 0 1 6.002 0c2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.875.12 3.178.77.84 1.235 1.911 1.235 3.221 0 4.61-2.807 5.624-5.48 5.921.431.372.816 1.103.816 2.222 0 1.604-.015 2.896-.015 3.293z"/></svg>
+  </a>
+
+  <!-- LeetCode -->
+  <a class="icon-btn" href="https://leetcode.com/u/Ikjotsarneja/" target="_blank" rel="noreferrer noopener" aria-label="LeetCode">
+    <!-- simple LC-style glyph (monochrome to match the set) -->
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M14.6 3.2a1.6 1.6 0 0 1 2.26 0l.84.83a1.6 1.6 0 0 1 0 2.27l-6.9 6.93 3.02 3.03a1.6 1.6 0 1 1-2.26 2.26l-4.15-4.15a1.6 1.6 0 0 1 0-2.26l7.19-7.2zM17.75 13.5a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5z"/>
+    </svg>
+  </a>
+</div>
+</section>
+
+
+   <!-- ABOUT -->
+<section id="about" class="section container about-section">
+  <p class="section-eyebrow">Get To Know More</p>
+  <h2 class="section-title">About Me</h2>
+
+  <div class="about-grid">
+    <!-- Left: Photo -->
+    <figure class="about-photo">
+      <img class="about-img" src="4.PNG" alt="Ikjot profile side" loading="lazy" decoding="async" />
+    </figure>
+
+    <!-- Right: Cards + Text -->
+    <div class="about-right">
+      <div class="info-cards">
+        <article class="info-card">
+          <div class="info-emoji">🏅</div>
+          <h3>Experience</h3>
+          <p>Software Developer | 3x Intern |<br>ML, iOS, and Cloud-DevOps Enthusiast</p>
+        </article>
+
+        <article class="info-card">
+          <div class="info-emoji">🎓</div>
+          <h3>Education</h3>
+          <p>Masters in Software Engineering @ ASU<br>Bachelors in Computer Science @ PTU</p>
+        </article>
+      </div>
+
+      <p class="about-paragraph">
+I’m a passionate and innovation-driven Software Engineer specializing in Cloud Infrastructure, DevOps, and Full-Stack Development, with a flair for building elegant, high-performance solutions. Certified in AWS Solutions Architecture, I thrive on crafting scalable, secure, and seamless applications that merge creativity with precision. With hands-on experience in React, Python, Docker, and Kubernetes, I love transforming complex ideas into interactive, user-centered systems. Every project I build reflects my dedication to learning, excellence, and the art of combining technology with real-world impact.      </p>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SKILLS -->
+<section id="skills" class="section container">
+  <p class="section-eyebrow">Explore My</p>
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-grid">
+    <!-- 1 -->
+    <article class="skill-card">
+      <div class="skill-icon" aria-hidden="true">
+        <!-- monitor (frontend) -->
+        <svg viewBox="0 0 24 24"><path d="M3 5h18v11H3zM8 21h8M12 16v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Frontend Development</h3>
+      <p>React, TypeScript, Next.js, Tailwind, MUI</p>
+    </article>
+
+    <!-- 2 -->
+    <article class="skill-card">
+      <div class="skill-icon" aria-hidden="true">
+        <!-- server (backend) -->
+        <svg viewBox="0 0 24 24"><path d="M3 6h18v4H3zM3 14h18v4H3zM7 8h.01M7 16h.01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Backend Development</h3>
+      <p>Node.js, Express.js, REST/GraphQL, PostgreSQL, MongoDB</p>
+    </article>
+
+    <!-- 3 -->
+    <article class="skill-card">
+      <div class="skill-icon" aria-hidden="true">
+        <!-- cloud -->
+        <svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 1 1 1-7 6 6 0 0 1 11 3h1a3 3 0 0 1 0 6H7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Cloud Engineering</h3>
+      <p>AWS (S3, EC2, Lambda, RDS), IAM, CI/CD, Terraform (basic)</p>
+    </article>
+
+    <!-- 4 -->
+    <article class="skill-card">
+      <div class="skill-icon" aria-hidden="true">
+        <!-- gears (devops) -->
+        <svg viewBox="0 0 24 24"><path d="M9 12a3 3 0 1 0 6 0 3 3 0 0 0-6 0Zm10 0a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>DevOps</h3>
+      <p>Docker, GitHub Actions, Nginx, Monitoring (logs/metrics)</p>
+    </article>
+
+    <!-- 5 -->
+    <article class="skill-card">
+      <div class="skill-icon" aria-hidden="true">
+        <!-- brain (AI/ML) -->
+        <svg viewBox="0 0 24 24"><path d="M8 6a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3m8-12a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3M8 6a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3M8 18a3 3 0 0 1 3 3m2-15v15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>AI / ML</h3>
+      <p>Python, scikit-learn, Pandas, basic NLP, model serving</p>
+    </article>
+
+    <!-- 6 -->
+    <article class="skill-card">
+      <div class="skill-icon" aria-hidden="true">
+        <!-- phone (mobile) -->
+        <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2" ry="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="18" r="1" fill="currentColor"/></svg>
+      </div>
+      <h3>Mobile</h3>
+      <p>React Native / Expo, iOS Simulator, basic TestFlight flow</p>
+    </article>
+
+    <!-- 7 -->
+    <article class="skill-card">
+      <div class="skill-icon" aria-hidden="true">
+        <!-- database (data eng) -->
+        <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </div>
+      <h3>Data Engineering</h3>
+      <p>ETL basics, SQL tuning, caching, SimpleDB/Redis (intro)</p>
+    </article>
+
+    <!-- 8 -->
+    <article class="skill-card">
+      <div class="skill-icon" aria-hidden="true">
+        <!-- check (testing) -->
+        <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Testing & QA</h3>
+      <p>Jest, React Testing Library, Postman collections</p>
+    </article>
+
+        <!-- 9 -->
+    <article class="skill-card">
+  <div class="skill-icon" aria-hidden="true">
+    <!-- iOS / iPhone icon -->
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="7" y="2" width="10" height="20" rx="2" ry="2"
+            fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <circle cx="12" cy="18" r="1" fill="currentColor"/>
+    </svg>
+  </div>
+  <h3>iOS Development</h3>
+  <p>Swift, SwiftUI, UIKit, Xcode, Combine, Core Data, REST APIs</p>
+</article>
+  </div>
+</section>
+
+
+  
+
+<!-- PROJECTS -->
+<section id="projects" class="section container">
+  <p class="section-eyebrow">Browse My Recent</p>
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-grid">
+    <!-- Row 1 -->
+    <article class="project-card">
+      <img src="interactive-games-smart-tv-1.jpg" alt="Project One thumbnail" />
+      <h3>AI-Powered Interactive Kids Educational TV</h3>
+      <div class="project-actions single">
+        <a class="btn ghost" href="#" target="_blank">GitHub</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img src="intelleginet chatbot.jpg" alt="Intelligent Chatbot thumbnail" />
+      <h3>Intelligent Chatbot for Customer Support Using AWS Lex</h3>
+      <div class="project-actions single">
+        <a class="btn ghost" href="#" target="_blank">GitHub</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img src="ai dashboard.png" alt="AI Feedback Dashboard thumbnail" />
+      <h3>AI Powered Feedback Dashboard for Online Learning</h3>
+      <div class="project-actions single">
+        <a class="btn ghost" href="#" target="_blank">GitHub</a>
+      </div>
+    </article>
+
+    <!-- Row 2 -->
+    <article class="project-card">
+      <img src="Cloud-Architect-Resume.jpg" alt="Cloud Resume Builder thumbnail" />
+      <h3>Cloud Based Resume Builder</h3>
+      <div class="project-actions single">
+        <a class="btn ghost" href="#" target="_blank">GitHub</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img src="hiiii.jpeg" alt="Dating App thumbnail" />
+      <h3>Dating Application</h3>
+      <div class="project-actions single">
+        <a class="btn ghost" href="#" target="_blank">GitHub</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img src="cattle.webp" alt="Cattle Health Prediction thumbnail" />
+      <h3>Cattle Health Prediction through Behavioral Analysis</h3>
+      <div class="project-actions single">
+        <a class="btn ghost" href="#" target="_blank">GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section container exp-section">
+  <p class="section-eyebrow">Where I've Worked</p>
+  <h2 class="section-title">Experience</h2>
+
+  <div class="exp-wrap">
+    <!-- Hidden radios (tabs) -->
+    <input class="exp-radio" type="radio" name="exp" id="exp-1" checked>
+    <input class="exp-radio" type="radio" name="exp" id="exp-2">
+    <input class="exp-radio" type="radio" name="exp" id="exp-3">
+    <input class="exp-radio" type="radio" name="exp" id="exp-4">
+
+    <!-- Left: Companies list -->
+    <aside class="exp-tabs" role="tablist" aria-label="Companies">
+      <label class="exp-tab" for="exp-1" role="tab" aria-controls="panel-1">Azalio Technologies - 2025</label>
+      <label class="exp-tab" for="exp-2" role="tab" aria-controls="panel-2">Arizona State University - 2025</label>
+      <label class="exp-tab" for="exp-3" role="tab" aria-controls="panel-3">Apptunix - 2024</label>
+      <label class="exp-tab" for="exp-4" role="tab" aria-controls="panel-4">Indian Institute of Technology - 2023</label>
+    </aside>
+
+    <!-- Right: Panels -->
+    <div class="exp-content">
+      <article id="panel-1" class="exp-panel" role="tabpanel" aria-labelledby="exp-1">
+        <h3 class="exp-role">
+          Cloud-Devops Intern <span class="at">|</span>
+          <a href="#" target="_blank" rel="noreferrer noopener">Azalio Technologies</a>
+        </h3>
+        <p class="exp-meta">Jun 2025 – Aug 2025 • Delaware, United States</p>
+        <ul class="exp-points">
+          <li>Automated environment provisioning with Ansible, improving deployment accuracy & cutting manual effort by 35%.</li>
+          <li>Containerized microservices using Docker, reducing setup time and improving environment consistency by 40%.</li>
+          <li>Deployed workloads on OpenShift, enhancing scalability, uptime, and overall system efficiency</li>
+          <li>Integrated CI/CD pipelines into the DevOps workflow, cutting release time and strengthening delivery reliability.</li>
+        </ul>
+      </article>
+
+      <article id="panel-2" class="exp-panel" role="tabpanel" aria-labelledby="exp-2">
+        <h3 class="exp-role">
+          Teaching Assistant <span class="at">|</span>
+          <a href="#" target="_blank" rel="noreferrer noopener">ASU, SGSUP</a>
+        </h3>
+        <p class="exp-meta">Aug 2025 – May 2026 • Arizona, United States</p>
+        <ul class="exp-points">
+          <li>Managed academic support for 600+ students across two courses at SGSUP improving engagement by 21%</li>
+        </ul>
+      </article>
+
+      <article id="panel-3" class="exp-panel" role="tabpanel" aria-labelledby="exp-3">
+        <h3 class="exp-role">
+          iOS Developer Intern <span class="at">|</span>
+          <a href="#" target="_blank" rel="noreferrer noopener">Apptunix</a>
+        </h3>
+        <p class="exp-meta">Sep 2023 – Mar 2024 • Punjab, India</p>
+        <ul class="exp-points">
+          <li>Designed and developed a feature-rich iOS app using Swift, SwiftUI, and Xcode, focusing on  and responsive layouts.</li>
+          <li>Integrated RESTful APIs and Core Data for seamless data synchronization and offline persistence.</li>
+          <li>Implemented Firebase Authentication and push notifications, improving user engagement by 35%.</li>
+          <li>Optimized app performance through lazy loading, memory profiling & asynchronous network calls, reducing load time by 42%.</li>
+        </ul>
+      </article>
+
+      <article id="panel-4" class="exp-panel" role="tabpanel" aria-labelledby="exp-4">
+        <h3 class="exp-role">
+          Research Assistant <span class="at">|</span>
+          <a href="#" target="_blank" rel="noreferrer noopener">IIT Roopnagar</a>
+        </h3>
+        <p class="exp-meta">Jan 2023 – Aug 2023 • Punjab, India</p>
+        <ul class="exp-points">
+          <li>Developed a ML model to detect Cattle diseases at early stages, achieving 95.5% accuracy on real-world datasets.</li>
+          <li>Performed data cleaning, analysis, and feature engineering to enhance model reliability and performance.</li>
+          <li>Built interactive Tableau dashboards to support data-driven decisions for veterinary outreach programs.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <p class="section-eyebrow">Get In Touch</p>
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-row">
+        <a class="chip" href="mailto:iarneja@asu.edu">✉️  iarneja@asu.edu</a>
+        <a class="chip" href="https://www.linkedin.com/in/ikjotsingh06" target="_blank" rel="noreferrer noopener">💼  LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p>Copyright © <span id="year"></span> Ikjot Singh Arneja. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll for same-page links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id=a.getAttribute('href');
+        if(id.length>1){
+          e.preventDefault();
+          document.querySelector(id).scrollIntoView({behavior:'smooth'});
+        }
+      })
+    })
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+
+<!-- =============================
+  FILE: styles.css
+  Save everything below as styles.css in the same folder as index.html
+============================== -->
